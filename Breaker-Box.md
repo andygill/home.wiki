@@ -7,8 +7,8 @@ Breaker Box
 | 5 |      |       | 6 |
 | 5 |      |       | 8 |
 | 5 |      |       | 10|
-| 5 |      | Outside light      | 12 |
-| 5 |      |       | 14 |
+| 5 |      |       | 12 |
+| 5 |      | Outside light       | 14 |
 
 
 
