@@ -10,7 +10,7 @@ Breaker Box
 | 11 |      |       | 12 |
 | 13 |      | Outside light (front porch) | 14 |
 | ... | ... | ... | ... |
-| 35  |      | Outside light (deak)  | 36 |
+| 35  |      | Family Room inc. Outside light (deck)  | 36 |
 
 
 
