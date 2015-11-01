@@ -10,6 +10,8 @@ Breaker Box
 | 11 |      |       | 12 |
 | 13 |      | Sprinkler, Outside front porch light, living room | 14 |
 | ... | ... | ... | ... |
+| 17 | ... | Entry Hall including Bathroom light | 18 |
+| ... | ... | ... | ... |
 | 35  |      | Family Room inc. Outside light (deck)  | 36 |
 
 
